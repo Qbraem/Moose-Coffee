@@ -235,7 +235,7 @@ const EVENTS = [
   { id: "halloween", name: "Halloween", shape: "oval", pal: "orange", glyph: "pumpkin", t: ["HAPPY", "HALLOWEEN"], l2: "31 OKTOBER", desc: "Koffie besteld op Halloween.", days: y => [ymd(y, 10, 31)] },
   { id: "sint", name: "Sinterklaas", shape: "tab", pal: "rust", glyph: "mitre", t: ["SINTER", "KLAAS"], l2: "6 DECEMBER", desc: "Koffie besteld op Sinterklaasdag.", days: y => [ymd(y, 12, 6)] },
   { id: "thanks", name: "Thanksgiving", shape: "pent", pal: "mustard", glyph: "pumpkin", t: ["THANKS", "GIVING"], l2: "NOVEMBER", desc: "Koffie besteld op Thanksgiving.", days: y => [ymd(y, 11, nthDow(y, 11, 4, 4))] },
-  { id: "blackfri", name: "Black Friday", shape: "shield", pal: "ink", glyph: "tag", t: ["BLACK", "FRIDAY"], l2: "NOVEMBER", desc: "Koffie besteld op Black Friday.", days: y => [ymd(y, 11, nthDow(y, 11, 4, 4) + 1)] },
+  { id: "blackfri", name: "Black Friday", shape: "shield", pal: "ink", glyph: "tag", t: ["BLACK", "FRIDAY"], l2: "27 + 28 NOV", desc: "Koffie besteld op Black Friday of de zaterdag erna.", days: y => { const f = nthDow(y, 11, 4, 4) + 1; return [ymd(y, 11, f), ymd(y, 11, f + 1)]; } },
   { id: "xmas", name: "Kerstmis", shape: "shield", pal: "forest", glyph: "tree", t: ["MERRY", "KERSTMIS"], l2: "24 25 DEC", desc: "Koffie besteld met Kerstmis.", days: y => [ymd(y, 12, 24), ymd(y, 12, 25)] },
   { id: "nye", name: "Oud en nieuw", shape: "oval", pal: "navy", glyph: "firework", t: ["OUD &", "NIEUW"], l2: "31 DEC", desc: "Koffie besteld op oudejaarsdag of nieuwjaarsdag.", days: y => [ymd(y, 12, 31), ymd(y, 1, 1)] },
   { id: "valentine", name: "Valentijn", shape: "tab", pal: "rust", glyph: "heart", t: ["VALENTIJN"], l2: "14 FEBRUARI", desc: "Koffie besteld op Valentijn.", days: y => [ymd(y, 2, 14)] },

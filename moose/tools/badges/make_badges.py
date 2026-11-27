@@ -210,7 +210,7 @@ BADGES = [
       art=lambda: stars([(110, 230, .8), (410, 250, .8), (150, 300, .5)], "#FFE9B0") + mitre(260, 470, 1.02) + bean(120, 496, .8, 12) + bean(412, 500, .8, -18)),
  dict(id="thanks", t=["THANKS", "GIVING"], l2="NOVEMBER", kick="MOOSE COFFEE", shape="pent", sky=("#D9A441", "#F4D58C"), gnd=("#7A3A14", "#4A210B"), rim=CREAM,
       art=lambda: sun(390, 270, 36, "#FFF0BC") + pumpkin(260, 478, 1.0, col1="#EE8A1E", col2="#B84F12") + leafmaple(110, 490, .3, "#C0521C", "#7A3412", -18) + leafmaple(414, 494, .3, "#E3A02B", "#8E5B14", 18)),
- dict(id="blackfri", t=["BLACK", "FRIDAY"], l2="27 NOVEMBER", kick="MOOSE COFFEE", shape="shield", sky=("#26262B", "#4A4A54"), gnd=("#141416", "#08080A"), rim=CREAM,
+ dict(id="blackfri", t=["BLACK", "FRIDAY"], l2="27 + 28 NOV", kick="MOOSE COFFEE", shape="shield", sky=("#26262B", "#4A4A54"), gnd=("#141416", "#08080A"), rim=CREAM,
       art=lambda: stars([(110, 240, .8), (420, 250, .9), (330, 200, .6)], "#FFD66B") + tag(274, 470, 1.0) + bean(112, 500, .8, 18, "#2A1A12", "#5A3A22") + bean(408, 504, .8, -20, "#2A1A12", "#5A3A22")),
  dict(id="xmas", t=["MERRY", "KERSTMIS"], l2="24 + 25 DEC", kick="MOOSE COFFEE", shape="shield", sky=("#1F5B3E", "#7DB591"), gnd=("#6C1F1D", "#3F1010"), rim=BUTTER,
       art=lambda: stars([(110, 240, .8), (420, 240, .9), (150, 300, .5), (390, 300, .5)], CREAM) + tree(260, 480, .98) + bean(110, 500, .8, 18) + bean(414, 504, .8, -20)),
